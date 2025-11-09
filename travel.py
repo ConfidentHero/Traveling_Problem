@@ -54,7 +54,7 @@ while repeat:
         print("Passenger Name\t",name)
         print("Vehicle Type\t",type1(t))
         print("Distance\t",dist," km")
-        rate=dist*vehicle(type1(type),dist)
+        rate=dist*vehicle(type1(t),dist)
         print("Base Fare\t",rate)
         if rate>1500:
             print("Discount (5%)\t",desc(rate))
