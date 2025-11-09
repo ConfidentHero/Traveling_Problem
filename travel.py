@@ -1,9 +1,9 @@
-def type1(type):
-    if type==1:
+def type1(t):
+    if t==1:
         return "Bike"
-    elif type==2:
+    elif t==2:
         return "Car"
-    elif type==3:
+    elif t==3:
         return "Bus"
 
 def vehicle(veh,dist):
@@ -46,13 +46,13 @@ while repeat:
             print("Distance can't be negative or zero")
             continue
 
-        type=int(input("Enter Vehicle Type (1 for Bike, 2 for Car, 3 for Bus)\n\n"))
-        if type!=1 or type!=2 or type!=2:
+        t=int(input("Enter Vehicle Type (1 for Bike, 2 for Car, 3 for Bus)\n\n"))
+        if t not in [1,2,3] :
             print("Enter the currect vehicle type\t\n\n")
             continue
 
         print("Passenger Name\t",name)
-        print("Vehicle Type\t",type1(type))
+        print("Vehicle Type\t",type1(t))
         print("Distance\t",dist," km")
         rate=dist*vehicle(type1(type),dist)
         print("Base Fare\t",rate)
